@@ -1,1 +1,1 @@
-# Portais-tecnol-gico
+# Portais-tecnologico
